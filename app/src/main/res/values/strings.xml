@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">218FS</string>
+    <string name="nav_lobby">大廳</string>
+    <string name="nav_gacha">召喚</string>
+    <string name="nav_gear">衣櫥</string>
+    <string name="nav_hub">冒險</string>
+    <string name="nav_profile">更新</string>
+    <string name="notif_channel_github_name">GitHub 版本更新</string>
+    <string name="notif_channel_github_desc">當 lcylcylcy-lcy/218FS 有新提交或版本更新時推播通知</string>
+    <string name="notif_channel_events_name">委託與活動提醒</string>
+    <string name="notif_channel_events_desc">每日委託刷新、聖誕活動進度與離線雲端同步完成通知</string>
+    <string name="notif_channel_leaderboard_name">無盡排位與榜首動態</string>
+    <string name="notif_channel_leaderboard_desc">無盡模式榜首異動與排位成績同步通知</string>
+    <string name="widget_218fs_description">顯示 218FS 金幣、奶鼠、每日委託與聖誕活動進度，點擊即可快速開局</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "218FS",
+  "description": "218 家族倖存者原生安卓版：支援離線遊玩、GitHub 自動同步更新與系統推送通知。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
